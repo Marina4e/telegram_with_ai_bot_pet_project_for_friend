@@ -9,8 +9,14 @@
 - експорт історії в .txt
 - режим відповідей: коротко / детально
 - зміну system prompt прямо в Telegram
+  
 Він простий у користуванні й підходить новачкам, навіть якщо ви ще не знаєте Python. Для першого запуску виконайте наведені нижче кроки по черзі.
 Інструкція призначена для **Windows**. Потрібні інтернет, Telegram, Python 3.12.10, токен Telegram-бота і, для відповідей AI, ключ OpenAI API. Git та VS Code необов’язкові. Звернення до API можуть бути платними.
+
+<img width="965" height="763" alt="Buttons1" src="https://github.com/user-attachments/assets/159d5b96-8e4b-439f-92c7-7db003cadf32" />
+<img width="945" height="524" alt="Buttons2" src="https://github.com/user-attachments/assets/6de1b8f4-b119-4d38-a8d6-0c96f17f95e5" />
+<img width="963" height="755" alt="work3" src="https://github.com/user-attachments/assets/a19120b2-75a3-455b-8253-31e08554607e" />
+
 
 ## 1. Отримайте папку проєкту
 
